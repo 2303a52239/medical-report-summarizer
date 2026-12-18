@@ -1,0 +1,7 @@
+streamlit>=1.36
+anthropic>=0.40
+pypdf>=4.2
+Pillow>=10.3
+pytesseract>=0.3.10
+python-dotenv>=1.0
+pytest>=8.0

@@ -1,0 +1,20 @@
+CITY DIAGNOSTICS LABORATORY
+Patient Name: Test Patient
+Age/Sex: 24 / F
+Phone: 9876543210
+
+COMPLETE BLOOD COUNT
+Hemoglobin: 10.2 g/dL (12.0 - 15.5)
+Total Leucocyte Count: 7200 /cumm (4000 - 11000)
+Platelet Count: 140000 /cumm (150000 - 450000)
+
+BIOCHEMISTRY
+Fasting Blood Sugar: 112 mg/dL (70 - 100)
+HbA1c: 5.9 %
+Total Cholesterol: 214 mg/dL
+Vitamin D: 18 ng/mL (30 - 100)
+TSH: 2.1 mIU/L (0.4 - 4.5)
+
+Impression: Mild anaemia, borderline high fasting sugar, Vitamin D deficiency.
+Advice: Iron-rich diet, follow-up after 3 months. Repeat HbA1c after 3 months.
+Tab. Vitamin D3 60000 IU once weekly for 8 weeks
